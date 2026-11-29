@@ -445,6 +445,7 @@
     .pl-tab td.n, .pl-tab th.n { text-align: right; font-variant-numeric: tabular-nums; }
     .pl-acoes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
     #plano-aplicar:disabled { opacity: .5; cursor: not-allowed; }
+    #aviso-demo { white-space: nowrap; } @media (max-width: 767px) { #aviso-demo { bottom: 80px; } }
     /* tela de acesso (primeiro acesso) */
     .gate-acesso { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 16px; background: rgba(10, 12, 16, .92); }
     .gate-acesso[hidden] { display: none; }
@@ -6435,7 +6436,7 @@
   function avisoDemo() {
     const b = document.createElement('div');
     b.id = 'aviso-demo'; b.setAttribute('role', 'status');
-    b.style.cssText = 'position:sticky;top:0;z-index:70;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:6px 12px;background:#fbbf24;color:#1f2937;font-size:13px;font-weight:700';
+    b.style.cssText = 'position:fixed;bottom:10px;left:50%;transform:translateX(-50%);z-index:70;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:6px 8px 6px 14px;border-radius:999px;background:#fbbf24;color:#1f2937;font-size:12.5px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.35)';
     b.innerHTML = 'Demonstração · dados fictícios <button type="button" style="min-height:32px;padding:0 10px;border-radius:8px;border:1px solid #1f2937;background:transparent;color:#1f2937;font-weight:700;cursor:pointer" onclick="sairDemo()">Sair da demonstração</button>';
     document.body.prepend(b);
   }
