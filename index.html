@@ -190,10 +190,11 @@
     :root { --contorno-dia: #e5e7eb; } body.light-mode { --contorno-dia: #64748b; }
     .card-dia { border-color: var(--contorno-dia); }
     /* fotos: foto larga no cabeçalho, foto alta no bloco lateral, com véu escuro nos dois temas */
-    .lat-foto { background: linear-gradient(180deg, rgba(19,22,28,.74) 0%, rgba(19,22,28,.84) 100%), #13161c; min-height: 220px; justify-content: center; }
+    .lat-foto { background: linear-gradient(180deg, rgba(19,22,28,.74) 0%, rgba(19,22,28,.84) 100%), url(foto-painel.jpg) center / cover, #13161c; min-height: 220px; justify-content: center; }
     .lat-foto h1 { color: #f1f5f9; } .lat-foto p { color: #cbd5e1; }
     .lat-avatar { width: 84px; height: 84px; border-radius: 50%; border: 3px solid rgba(255,255,255,.85); background: #0f172a; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,.4); flex: none; }
     .lat-avatar img { width: 100%; height: 100%; object-fit: cover; } .lat-avatar img.logo-fallback { object-fit: contain; padding: 6px; }
+    .lat-avatar img.lat-simbolo { object-fit: contain; padding: 8px; background: #0f172a; }
     .lat-avatar { display: grid; place-items: center; } .lat-avatar-ic { font-size: 36px; color: #cbd5e1; } .lat-barra .lat-avatar-ic { font-size: 20px; }
     /* estrela e peso */
     .edt-estrela { width: 24px; height: 24px; border-radius: 7px; display: inline-grid; place-items: center; border: 0; cursor: pointer; color: var(--estrela); background: var(--estrela-fundo); padding: 0; flex: none; }
@@ -1027,7 +1028,7 @@
   <aside id="barra-lateral" class="lat-barra w-64 bg-panel flex flex-col border-r border-theme shrink-0 z-20">
     <div class="lat-foto p-5 border-b border-theme flex flex-col items-center gap-2.5 text-center">
       <div class="lat-avatar">
-        <i class="fa-solid fa-user-graduate lat-avatar-ic" aria-hidden="true"></i>
+        <img src="simbolo-pmpe.png" alt="Brasão da Polícia Militar de Pernambuco" class="lat-simbolo">
       </div>
       <div>
         <h1 class="text-base font-bold tracking-tight">Central de Estudos · Edital PMPE</h1>
@@ -1064,7 +1065,7 @@
 
       <!-- ================= DASHBOARD ================= -->
       <div id="view-dashboard" class="block max-w-6xl mx-auto space-y-6">
-        <section id="hr" class="hr" aria-label="Resumo do dia">
+        <section id="hr" class="hr" style="--hr-img:url(foto-heroi.jpg)" aria-label="Resumo do dia">
           <svg width="0" height="0" style="position:absolute" aria-hidden="true">
             <symbol id="hr-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 12.5 10.5 16 17 8.5" fill="none" stroke="#0e1116" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
             <symbol id="hr-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M8.2 8.2l7.6 7.6M15.8 8.2l-7.6 7.6" fill="none" stroke="#0e1116" stroke-width="2.8" stroke-linecap="round"/></symbol>
